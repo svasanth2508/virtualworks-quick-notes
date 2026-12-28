@@ -73,3 +73,18 @@ curl_tests.md       Manual API test examples
 
 ## Credits
 Built using the supplied VirtualWorks Task 1 starter materials. No external images or icon assets are used. The page uses DM Sans and Manrope from Google Fonts, with system-font fallbacks.
+
+
+## Deploy online with Render
+
+GitHub Pages cannot run the Flask API or SQLite database. Deploy this repository as a **Render Web Service** instead. The included `render.yaml` configures the Python service and a persistent disk for the SQLite database.
+
+1. Sign in to Render and choose **New → Blueprint**.
+2. Connect GitHub and select `svasanth2508/virtualworks-quick-notes`.
+3. Render detects `render.yaml`. Review the service and disk settings, then apply/deploy.
+4. When the deploy finishes, open the Render service URL. It should show the actual Quick Notes application.
+5. Test saving a note, refresh the page, and confirm the note is still shown.
+
+The app uses `DATABASE_PATH=/var/data/notes.db` on Render so the database is stored on the attached persistent disk. The free Render web service plan may not support persistent disks; choose a plan that supports the disk if you need notes to survive redeploys/restarts. Without persistent storage, local SQLite data may be lost when the service is replaced.
+
+**GitHub Pages:** Keep it for repository documentation if desired. It is not the live app URL.
