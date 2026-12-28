@@ -91,11 +91,8 @@ The app uses `DATABASE_PATH=/var/data/notes.db` on Render so the database is sto
 
 ## Application Screenshots
 
-### Quick Notes Application
-![Quick Notes Application](screenshots/quick-notes.webp)
+### Empty Note Validation
 
-### Input Validation
-![Empty Note Validation](screenshots/quick-notes-validation.webp)
+![Quick Notes empty-note validation](screenshots/quick-notes-validation.webp)
 
-The application supports saving notes using Flask and SQLite.
-Empty notes are rejected with an appropriate validation message.
+The screenshot shows the Quick Notes interface rejecting an empty note and displaying a validation message. The application also supports saving notes using Flask and SQLite.
