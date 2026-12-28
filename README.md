@@ -88,3 +88,14 @@ GitHub Pages cannot run the Flask API or SQLite database. Deploy this repository
 The app uses `DATABASE_PATH=/var/data/notes.db` on Render so the database is stored on the attached persistent disk. The free Render web service plan may not support persistent disks; choose a plan that supports the disk if you need notes to survive redeploys/restarts. Without persistent storage, local SQLite data may be lost when the service is replaced.
 
 **GitHub Pages:** Keep it for repository documentation if desired. It is not the live app URL.
+
+## Application Screenshots
+
+### Quick Notes Application
+![Quick Notes Application](screenshots/quick-notes.webp)
+
+### Input Validation
+![Empty Note Validation](screenshots/quick-notes-validation.webp)
+
+The application supports saving notes using Flask and SQLite.
+Empty notes are rejected with an appropriate validation message.
