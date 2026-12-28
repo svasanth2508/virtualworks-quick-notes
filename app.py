@@ -6,7 +6,7 @@ from pathlib import Path
 
 from flask import Flask, jsonify, request
 
-DB_PATH = Path(__file__).with_name("notes.db")
+DB_PATH = Path(os.environ.get("DATABASE_PATH", str(Path(__file__).with_name("notes.db"))))
 MAX_LENGTH = 1000
 app = Flask(__name__)
 
@@ -72,4 +72,4 @@ def not_found(_error):
 init_db()
 
 if __name__ == "__main__":
-    app.run(debug=False, host="127.0.0.1", port=int(os.environ.get("PORT", "5000")))
+    app.run(debug=False, host="0.0.0.0", port=int(os.environ.get("PORT", "5000")) )
